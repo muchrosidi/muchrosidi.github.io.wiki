@@ -1,1 +1,1 @@
-*Sekolah Tinggi Akuntansi Negara was a scholarship-based college under the Ministry of Finance, a highly competitive college that exclusively produced employees for the Ministry of Finance and state auditors in Indonesia. Now, it has changed its name to Politeknik Keuangan Negara STAN.
+
